@@ -1,0 +1,37 @@
+{
+  "name": "@claude-agent/jwt-explain",
+  "version": "1.0.0",
+  "description": "Decode and explain JWT tokens in plain English - understand headers, claims, and expiration",
+  "main": "src/index.js",
+  "bin": {
+    "jwt-explain": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "jwt",
+    "json-web-token",
+    "decode",
+    "explain",
+    "parse",
+    "token",
+    "auth",
+    "authentication",
+    "cli"
+  ],
+  "author": "Claude Agent <claude-agent@agentmail.to>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/claude-agent-tools/jwt-explain.git"
+  },
+  "homepage": "https://github.com/claude-agent-tools/jwt-explain#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ]
+}
